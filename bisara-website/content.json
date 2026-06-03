@@ -1,0 +1,277 @@
+{
+  "firm": {
+    "name": "Bisara & Co.",
+    "full": "Bisara & Co. Advocates",
+    "city": "Jakarta, Indonesia",
+    "address": "Menara Sentosa, Level 31 · Jl. Jend. Sudirman Kav. 52 · Jakarta 12190",
+    "phone": "+62 21 5099 7400",
+    "email": "counsel@bisara.co.id",
+    "hours": "Mon–Fri · 09:00–18:00 WIB"
+  },
+  "nav": {
+    "homeHref": "/",
+    "items": [
+      { "id": "firm", "label": "Firm", "href": "/firm/" },
+      { "id": "practice", "label": "Practice", "href": "/practice/" },
+      { "id": "counsel", "label": "Counsel", "href": "/counsel/" },
+      { "id": "contact", "label": "Contact", "href": "/contact/" }
+    ],
+    "ctaButton": "Request counsel"
+  },
+  "hero": {
+    "eyebrow": "Advocates & Counsel · Jakarta",
+    "title": "Counsel that commands the room.",
+    "emphasizedWord": "commands",
+    "subtitle": "A Jakarta advocacy firm for the matters that cannot be lost.",
+    "primaryCta": "Request counsel",
+    "secondaryCta": "Our practice",
+    "scrollCue": "Scroll",
+    "muteLabels": {
+      "mute": "Mute showreel",
+      "unmute": "Unmute showreel"
+    },
+    "video": {
+      "muxId": "4IMYGcL01xjs7ek5ANO17JC4VQVUTsojZlnw4fXzwSxc",
+      "posterTime": 3
+    }
+  },
+  "intro": {
+    "eyebrow": "The Firm",
+    "statement": "We act when the stakes leave no room for error.",
+    "emphasizedPhrase": "no room for error",
+    "description": "Bisara & Co. pairs the discretion of a boutique with the firepower of a full-service practice — partner-led, cross-border, and built to win.",
+    "linkText": "About the firm"
+  },
+  "stats": {
+    "items": [
+      { "value": 850, "suffix": "+", "label": "Matters resolved" },
+      { "value": 25, "suffix": " yrs", "label": "At the bar" },
+      { "value": 98, "suffix": "%", "label": "Client retention" },
+      { "value": 45, "prefix": "IDR ", "suffix": "T+", "label": "Transactions advised" }
+    ]
+  },
+  "practice": {
+    "sectionTitle": "Six disciplines. One standard.",
+    "eyebrow": "Practice",
+    "linkText": "Explore the full practice",
+    "areas": [
+      {
+        "n": "01",
+        "title": "Corporate & Commercial",
+        "description": "M&A, joint ventures, foreign investment and board-level governance for companies that move first.",
+        "tags": ["M&A", "Joint Ventures", "FDI", "Governance"]
+      },
+      {
+        "n": "02",
+        "title": "Litigation & Disputes",
+        "description": "Commercial litigation and arbitration argued with conviction — from the district court to BANI and SIAC.",
+        "tags": ["Arbitration", "Commercial", "Enforcement"]
+      },
+      {
+        "n": "03",
+        "title": "Banking & Finance",
+        "description": "Syndicated lending, project finance and capital markets, structured to close on time and on terms.",
+        "tags": ["Lending", "Capital Markets", "Project Finance"]
+      },
+      {
+        "n": "04",
+        "title": "Real Estate & Property",
+        "description": "Acquisitions, development and land-rights strategy across Indonesia's fastest-growing corridors.",
+        "tags": ["Acquisition", "Development", "Land Rights"]
+      },
+      {
+        "n": "05",
+        "title": "Employment & Labour",
+        "description": "Workforce structuring, executive exits and union negotiation — pragmatic counsel for sensitive matters.",
+        "tags": ["Restructuring", "Disputes", "Compliance"]
+      },
+      {
+        "n": "06",
+        "title": "Intellectual Property",
+        "description": "Brand, technology and trade-secret protection, with enforcement that bites when it has to.",
+        "tags": ["Trademark", "Tech", "Enforcement"]
+      }
+    ]
+  },
+  "why": {
+    "sectionTitle": "Commitments that do not bend.",
+    "eyebrow": "Why Bisara",
+    "items": [
+      {
+        "title": "Senior-led, always",
+        "description": "A partner owns your matter end to end. You will never be handed to the bench."
+      },
+      {
+        "title": "Built for cross-border",
+        "description": "Fluent across Indonesian law and international practice, with a network in Singapore and beyond."
+      },
+      {
+        "title": "Litigation firepower",
+        "description": "We prepare every deal as if it will be tested — and try every case as if it will be won."
+      },
+      {
+        "title": "Discreet & responsive",
+        "description": "Confidentiality is absolute and access is direct. Your call is answered, not triaged."
+      }
+    ]
+  },
+  "team": {
+    "sectionTitle": "Senior lawyers, on every matter.",
+    "eyebrow": "Counsel",
+    "lede": "You retain partners, not just a name on the door. Meet the people who will argue your case.",
+    "members": [
+      {
+        "initials": "AB",
+        "name": "Angga Bisara, S.H., LL.M.",
+        "role": "Founding & Managing Partner",
+        "focus": "Corporate · Cross-border M&A",
+        "bar": "Admitted 2013 · PERADI"
+      },
+      {
+        "initials": "SW",
+        "name": "Sari Wijaya, S.H.",
+        "role": "Partner · Dispute Resolution",
+        "focus": "Arbitration · Commercial Litigation",
+        "bar": "Admitted 2006 · BANI Arbitrator"
+      },
+      {
+        "initials": "DT",
+        "name": "Daniel Tanuwijaya, LL.M.",
+        "role": "Partner · Banking & Finance",
+        "focus": "Capital Markets · Project Finance",
+        "bar": "Admitted 2008 · PERADI"
+      },
+      {
+        "initials": "MH",
+        "name": "Maya Hartono, S.H.",
+        "role": "Senior Associate · IP & Technology",
+        "focus": "Brand Protection · Data & Tech",
+        "bar": "Admitted 2014 · PERADI"
+      }
+    ]
+  },
+  "ctaBand": {
+    "eyebrow": "Request counsel",
+    "title": "Let's talk, in confidence.",
+    "emphasizedPhrase": "in confidence",
+    "description": "A partner reviews every enquiry personally and replies within one business day.",
+    "buttonText": "Start a conversation"
+  },
+  "footer": {
+    "blurb": "Advocates & legal counsel. Partner-led representation for consequential matters across Indonesia and the region.",
+    "navTitle": "Navigate",
+    "contactTitle": "Contact",
+    "copyright": "All rights reserved.",
+    "legalLinks": [
+      { "label": "Privacy", "href": "#" },
+      { "label": "Terms", "href": "#" },
+      { "label": "Disclaimer", "href": "#" }
+    ]
+  },
+  "firmPage": {
+    "pageHead": {
+      "eyebrow": "The Firm",
+      "title": "Quiet counsel, decisive advocacy.",
+      "emphasizedWord": "decisive",
+      "lede": "A Jakarta advocacy firm representing clients in the matters that define them."
+    },
+    "about": {
+      "title": "A boutique built for consequential matters.",
+      "emphasizedWord": "consequential",
+      "description": "Founded in Jakarta in 1999, we act for founders, boards, banks and the families behind them — when the stakes are high and the margin for error is none.",
+      "highlights": [
+        {
+          "icon": "scale",
+          "bold": "Advocacy first.",
+          "text": "Courtroom lawyers at heart — every matter is built to withstand a fight."
+        },
+        {
+          "icon": "globe",
+          "bold": "Cross-border fluency.",
+          "text": "Indonesian law, international standards, a network reaching Singapore and beyond."
+        },
+        {
+          "icon": "shield",
+          "bold": "Absolute discretion.",
+          "text": "Sensitive matters handled quietly, with partner-level confidentiality throughout."
+        }
+      ],
+      "figureLabel": "firm portrait — office / Jakarta skyline",
+      "statValue": "Est. 1999",
+      "statLabel": "Two decades at the Jakarta bar"
+    }
+  },
+  "practicePage": {
+    "pageHead": {
+      "eyebrow": "Practice",
+      "title": "Six disciplines. One standard.",
+      "emphasizedWord": "One standard",
+      "lede": "Deep, partner-led expertise across the matters that decide a company's future — advised as a single, coordinated team."
+    }
+  },
+  "counselPage": {
+    "pageHead": {
+      "eyebrow": "Counsel",
+      "title": "Senior lawyers, on every matter.",
+      "emphasizedWord": "on every matter",
+      "lede": "You retain partners, not just a name on the door. Meet the people who will argue your case."
+    }
+  },
+  "contactPage": {
+    "pageHead": {
+      "eyebrow": "Contact",
+      "title": "Let's talk, in confidence.",
+      "emphasizedWord": "in confidence",
+      "lede": "Tell us about your matter. A partner reviews every enquiry personally and replies within one business day."
+    },
+    "form": {
+      "fields": {
+        "name": {
+          "label": "Full name",
+          "placeholder": "Jane Halim",
+          "required": true,
+          "error": "Please tell us your name."
+        },
+        "email": {
+          "label": "Email",
+          "placeholder": "jane@company.com",
+          "required": true,
+          "error": "An email is required.",
+          "invalidError": "That email doesn't look right."
+        },
+        "phone": {
+          "label": "Phone",
+          "placeholder": "+62 …",
+          "error": "Check the phone number."
+        },
+        "area": {
+          "label": "Practice area",
+          "placeholder": "Select…",
+          "required": true,
+          "error": "Select a practice area.",
+          "otherOption": "Something else"
+        },
+        "message": {
+          "label": "How can we help?",
+          "placeholder": "Briefly describe your matter. Confidential and without obligation.",
+          "required": true,
+          "error": "A little more detail helps us route you."
+        }
+      },
+      "note": "Submitting does not create a lawyer–client relationship. All enquiries are privileged & confidential.",
+      "submitButton": "Send enquiry",
+      "sendingText": "Sending…",
+      "success": {
+        "title": "Your enquiry is with us.",
+        "message": "Thank you, {name}. A partner will respond within one business day — in strict confidence.",
+        "resetButton": "Send another"
+      }
+    },
+    "contactInfo": [
+      { "icon": "pin", "label": "Office", "valueKey": "address" },
+      { "icon": "phone", "label": "Telephone", "valueKey": "phone" },
+      { "icon": "mail", "label": "Email", "valueKey": "email" },
+      { "icon": "clock", "label": "Hours", "valueKey": "hours" }
+    ]
+  }
+}
