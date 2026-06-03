@@ -32,6 +32,7 @@ export default function RootLayout({
       </head>
       <body>
         <div className="ambient"></div>
+        <div className="dots"></div>
         <div id="root">{children}</div>
       </body>
     </html>

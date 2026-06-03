@@ -6,7 +6,7 @@ import { Icons } from './Icons';
 import content from '@/content.json';
 
 const MUX_HLS = `https://stream.mux.com/${content.hero.video.muxId}.m3u8`;
-const MUX_POSTER = `https://image.mux.com/${content.hero.video.muxId}/thumbnail.jpg?time=${content.hero.video.posterTime}`;
+const MUX_POSTER = `https://image.mux.com/${content.hero.video.muxId}/thumbnail.jpg?time=${content.hero.video.posterTime}&width=1920&height=1080&fit_mode=smartcrop`;
 
 export default function Hero() {
   const videoRef = useRef<HTMLVideoElement>(null);
@@ -24,7 +24,15 @@ export default function Hero() {
       } else {
         const Hls = (await import('hls.js')).default;
         if (Hls.isSupported()) {
-          hls = new Hls({ enableWorker: true, lowLatencyMode: false });
+          hls = new Hls({
+            enableWorker: true,
+            lowLatencyMode: false,
+            startLevel: 2,
+            capLevelToPlayerSize: false,
+            maxMaxBufferLength: 60,
+            maxBufferLength: 30,
+            maxBufferSize: 60 * 1000 * 1000,
+          });
           hls.loadSource(MUX_HLS);
           hls.attachMedia(v);
         } else {
